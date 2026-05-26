@@ -1,0 +1,339 @@
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: 'Segoe UI', sans-serif;
+
+    color: white;
+
+    overflow-x: hidden;
+
+    background: #07150c;
+}
+
+/* =========================
+   VÍDEO
+========================= */
+
+.video-background {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: hidden;
+
+    z-index: -2;
+}
+
+.video-background video {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    filter: brightness(90%);
+}
+
+/* =========================
+   OVERLAY
+========================= */
+
+.overlay {
+
+    min-height: 100vh;
+
+    background: transparent;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+
+    background:
+        rgba(6, 30, 14, 0.78) !important;
+
+    backdrop-filter: blur(12px);
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.06);
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.25);
+}
+
+.navbar-brand {
+
+    color: #86efac !important;
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+}
+
+.nav-link {
+
+    color: #f8fafc !important;
+
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+
+    color: #4ade80 !important;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card-custom {
+
+    background:
+        rgba(8, 35, 18, 0.72);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 24px;
+
+    border:
+        1px solid rgba(255,255,255,0.06);
+
+    box-shadow:
+        0 8px 32px rgba(0,0,0,0.35);
+
+    transition: 0.3s;
+}
+
+.card-custom:hover {
+
+    transform: translateY(-4px);
+
+    border:
+        1px solid rgba(74,222,128,0.30);
+
+    box-shadow:
+        0 10px 28px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+
+h1 {
+
+    font-size: 2.8rem;
+
+    font-weight: bold;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 2px 10px rgba(0,0,0,0.3);
+}
+
+h2 {
+
+    color: #ffffff;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-control,
+.form-select {
+
+    background:
+        rgba(255,255,255,0.06);
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+
+    color: white;
+
+    border-radius: 14px;
+
+    padding: 12px;
+
+    transition: 0.3s;
+}
+
+.form-control::placeholder {
+
+    color: #cbd5e1;
+}
+
+.form-control:focus,
+.form-select:focus {
+
+    background:
+        rgba(255,255,255,0.1);
+
+    color: white;
+
+    border: 1px solid #4ade80;
+
+    box-shadow:
+        0 0 12px rgba(74,222,128,0.25);
+}
+
+/* =========================
+   SELECT
+========================= */
+
+select option {
+
+    background: #0b2412;
+
+    color: white;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.form-label {
+
+    color: #f1f5f9;
+
+    font-weight: 600;
+}
+
+/* =========================
+   BOTÃO
+========================= */
+
+.btn-success {
+
+    background: #22c55e;
+
+    border: none;
+
+    border-radius: 14px;
+
+    padding: 14px 35px;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-success:hover {
+
+    background: #16a34a;
+
+    transform: scale(1.03);
+
+    box-shadow:
+        0 0 18px rgba(74,222,128,0.35);
+}
+
+/* =========================
+   ALERTAS
+========================= */
+
+.alert {
+
+    border: none;
+
+    border-radius: 16px;
+}
+
+.alert-success {
+
+    background:
+        rgba(34,197,94,0.15);
+
+    color: #dcfce7;
+}
+
+.alert-info {
+
+    background:
+        rgba(16,185,129,0.15);
+
+    color: #d1fae5;
+}
+
+/* =========================
+   RESULTADOS
+========================= */
+
+#resultado,
+#dicas {
+
+    margin-top: 20px;
+}
+
+/* =========================
+   GRÁFICOS
+========================= */
+
+canvas {
+
+    background: rgba(255,255,255,0.95);
+
+    border-radius: 16px;
+
+    padding: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    background:
+        rgba(5, 20, 10, 0.82);
+
+    backdrop-filter: blur(10px);
+
+    color: #cbd5e1;
+
+    border-top:
+        1px solid rgba(255,255,255,0.06);
+
+    padding: 18px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+
+        font-size: 2rem;
+    }
+
+    .btn-success {
+
+        width: 100%;
+    }
+
+    .card-custom {
+
+        padding: 20px !important;
+    }
+}
